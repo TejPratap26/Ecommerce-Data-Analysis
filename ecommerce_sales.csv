@@ -1,0 +1,601 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,payment_method,city,revenue
+ORD00001,2025-05-21,CUST0032,Perfume,Beauty,1,50,Credit Card,Mumbai,50
+ORD00002,2025-10-07,CUST0012,Yoga Mat,Sports,1,25,Net Banking,Hyderabad,25
+ORD00003,2025-04-22,CUST0030,Wireless Headphones,Electronics,1,45,Net Banking,Patna,45
+ORD00004,2025-11-29,CUST0090,Desk Lamp,Home,1,22,Net Banking,Hyderabad,22
+ORD00005,2025-05-23,CUST0104,Casual T-Shirt,Fashion,1,18,UPI,Mumbai,18
+ORD00006,2025-05-23,CUST0020,Yoga Mat,Sports,1,25,Credit Card,Pune,25
+ORD00007,2025-02-19,CUST0046,Bluetooth Speaker,Electronics,1,35,Debit Card,Kolkata,35
+ORD00008,2025-10-02,CUST0016,Wireless Headphones,Electronics,2,45,Cash on Delivery,Delhi,90
+ORD00009,2025-11-18,CUST0080,Desk Lamp,Home,1,22,Debit Card,Bengaluru,22
+ORD00010,2025-12-05,CUST0030,Yoga Mat,Sports,1,25,Debit Card,Delhi,25
+ORD00011,2025-07-14,CUST0036,Casual T-Shirt,Fashion,3,18,Cash on Delivery,Pune,54
+ORD00012,2025-04-18,CUST0086,Smart Watch,Electronics,1,80,Debit Card,Delhi,80
+ORD00013,2025-10-01,CUST0094,Skincare Kit,Beauty,2,28,Credit Card,Mumbai,56
+ORD00014,2025-11-24,CUST0089,Bed Sheet Set,Home,1,30,Net Banking,Bengaluru,30
+ORD00015,2025-01-29,CUST0030,Perfume,Beauty,1,50,UPI,Pune,50
+ORD00016,2025-04-19,CUST0117,Coffee Maker,Home,1,60,Net Banking,Pune,60
+ORD00017,2025-07-22,CUST0114,Casual T-Shirt,Fashion,2,18,Cash on Delivery,Mumbai,36
+ORD00018,2025-10-15,CUST0069,Jeans,Fashion,1,40,Debit Card,Hyderabad,40
+ORD00019,2025-04-23,CUST0018,Skincare Kit,Beauty,1,28,Net Banking,Jaipur,28
+ORD00020,2025-02-26,CUST0020,Bluetooth Speaker,Electronics,2,35,Credit Card,Hyderabad,70
+ORD00021,2025-07-15,CUST0077,Skincare Kit,Beauty,1,28,Cash on Delivery,Kolkata,28
+ORD00022,2025-01-06,CUST0088,Desk Lamp,Home,3,22,UPI,Kolkata,66
+ORD00023,2025-05-31,CUST0056,Perfume,Beauty,1,50,Credit Card,Jaipur,50
+ORD00024,2025-05-15,CUST0065,Wireless Headphones,Electronics,4,45,Credit Card,Delhi,180
+ORD00025,2025-11-24,CUST0065,Perfume,Beauty,1,50,Net Banking,Bengaluru,50
+ORD00026,2025-03-24,CUST0070,Smart Watch,Electronics,1,80,Net Banking,Patna,80
+ORD00027,2025-01-10,CUST0015,Skincare Kit,Beauty,1,28,Debit Card,Kolkata,28
+ORD00028,2025-10-18,CUST0011,Casual T-Shirt,Fashion,1,18,UPI,Jaipur,18
+ORD00029,2025-09-30,CUST0099,Bluetooth Speaker,Electronics,4,35,Credit Card,Mumbai,140
+ORD00030,2025-10-09,CUST0022,Perfume,Beauty,1,50,Debit Card,Hyderabad,50
+ORD00031,2025-12-20,CUST0026,Casual T-Shirt,Fashion,3,18,Debit Card,Hyderabad,54
+ORD00032,2025-08-13,CUST0116,Perfume,Beauty,2,50,Net Banking,Jaipur,100
+ORD00033,2025-02-02,CUST0044,Bluetooth Speaker,Electronics,1,35,UPI,Bengaluru,35
+ORD00034,2025-02-06,CUST0091,Skincare Kit,Beauty,1,28,UPI,Bengaluru,28
+ORD00035,2025-06-19,CUST0010,Bluetooth Speaker,Electronics,3,35,Net Banking,Bengaluru,105
+ORD00036,2025-04-20,CUST0070,Jeans,Fashion,2,40,Credit Card,Jaipur,80
+ORD00037,2025-07-28,CUST0025,Casual T-Shirt,Fashion,2,18,UPI,Delhi,36
+ORD00038,2025-08-05,CUST0053,Perfume,Beauty,1,50,Cash on Delivery,Patna,50
+ORD00039,2025-11-27,CUST0013,Perfume,Beauty,2,50,UPI,Hyderabad,100
+ORD00040,2025-02-25,CUST0032,Yoga Mat,Sports,1,25,Credit Card,Bengaluru,25
+ORD00041,2025-08-05,CUST0024,Desk Lamp,Home,1,22,Debit Card,Jaipur,22
+ORD00042,2025-02-08,CUST0057,Casual T-Shirt,Fashion,3,18,Net Banking,Delhi,54
+ORD00043,2025-10-04,CUST0108,Wireless Headphones,Electronics,2,45,UPI,Delhi,90
+ORD00044,2025-09-06,CUST0062,Casual T-Shirt,Fashion,1,18,Credit Card,Hyderabad,18
+ORD00045,2025-01-02,CUST0050,Wireless Headphones,Electronics,1,45,Debit Card,Jaipur,45
+ORD00046,2025-10-12,CUST0085,Jeans,Fashion,1,40,Cash on Delivery,Mumbai,40
+ORD00047,2025-01-30,CUST0075,Casual T-Shirt,Fashion,1,18,Net Banking,Patna,18
+ORD00048,2025-01-26,CUST0075,Yoga Mat,Sports,1,25,Cash on Delivery,Mumbai,25
+ORD00049,2025-02-11,CUST0109,Wireless Headphones,Electronics,4,45,Credit Card,Delhi,180
+ORD00050,2025-05-01,CUST0052,Skincare Kit,Beauty,1,28,UPI,Bengaluru,28
+ORD00051,2025-11-14,CUST0011,Skincare Kit,Beauty,2,28,Cash on Delivery,Pune,56
+ORD00052,2025-06-10,CUST0031,Jeans,Fashion,1,40,Debit Card,Hyderabad,40
+ORD00053,2025-06-03,CUST0059,Smart Watch,Electronics,2,80,Debit Card,Delhi,160
+ORD00054,2025-10-16,CUST0013,Wireless Headphones,Electronics,1,45,UPI,Bengaluru,45
+ORD00055,2025-06-28,CUST0113,Desk Lamp,Home,1,22,UPI,Bengaluru,22
+ORD00056,2025-08-13,CUST0107,Sneakers,Fashion,1,55,Net Banking,Kolkata,55
+ORD00057,2025-12-01,CUST0068,Skincare Kit,Beauty,4,28,UPI,Kolkata,112
+ORD00058,2025-03-10,CUST0034,Perfume,Beauty,1,50,UPI,Delhi,50
+ORD00059,2025-05-20,CUST0037,Yoga Mat,Sports,2,25,Net Banking,Bengaluru,50
+ORD00060,2025-12-18,CUST0082,Yoga Mat,Sports,1,25,Debit Card,Jaipur,25
+ORD00061,2025-01-27,CUST0012,Jeans,Fashion,3,40,Cash on Delivery,Kolkata,120
+ORD00062,2025-03-08,CUST0082,Wireless Headphones,Electronics,1,45,Debit Card,Mumbai,45
+ORD00063,2025-12-28,CUST0055,Yoga Mat,Sports,1,25,Net Banking,Patna,25
+ORD00064,2025-12-20,CUST0116,Bluetooth Speaker,Electronics,1,35,Credit Card,Patna,35
+ORD00065,2025-03-17,CUST0056,Sneakers,Fashion,2,55,Credit Card,Patna,110
+ORD00066,2025-01-21,CUST0116,Jeans,Fashion,1,40,Debit Card,Bengaluru,40
+ORD00067,2025-02-22,CUST0046,Perfume,Beauty,1,50,Net Banking,Hyderabad,50
+ORD00068,2025-05-02,CUST0111,Skincare Kit,Beauty,2,28,Credit Card,Mumbai,56
+ORD00069,2025-06-20,CUST0101,Coffee Maker,Home,1,60,Cash on Delivery,Bengaluru,60
+ORD00070,2025-12-26,CUST0014,Jeans,Fashion,1,40,Cash on Delivery,Patna,40
+ORD00071,2025-08-24,CUST0045,Bed Sheet Set,Home,1,30,Debit Card,Bengaluru,30
+ORD00072,2025-04-09,CUST0052,Casual T-Shirt,Fashion,1,18,Debit Card,Kolkata,18
+ORD00073,2025-05-23,CUST0045,Bluetooth Speaker,Electronics,4,35,Net Banking,Hyderabad,140
+ORD00074,2025-10-02,CUST0043,Perfume,Beauty,4,50,UPI,Delhi,200
+ORD00075,2025-05-16,CUST0005,Jeans,Fashion,1,40,UPI,Hyderabad,40
+ORD00076,2025-06-10,CUST0056,Sneakers,Fashion,2,55,Net Banking,Delhi,110
+ORD00077,2025-04-08,CUST0033,Coffee Maker,Home,3,60,UPI,Hyderabad,180
+ORD00078,2025-10-03,CUST0088,Wireless Headphones,Electronics,1,45,Credit Card,Pune,45
+ORD00079,2025-12-07,CUST0118,Coffee Maker,Home,1,60,Debit Card,Pune,60
+ORD00080,2025-06-03,CUST0065,Perfume,Beauty,3,50,Debit Card,Hyderabad,150
+ORD00081,2025-06-01,CUST0071,Sneakers,Fashion,1,55,Credit Card,Bengaluru,55
+ORD00082,2025-07-14,CUST0087,Coffee Maker,Home,2,60,Credit Card,Kolkata,120
+ORD00083,2025-01-01,CUST0039,Coffee Maker,Home,1,60,Debit Card,Bengaluru,60
+ORD00084,2025-11-07,CUST0084,Coffee Maker,Home,2,60,Debit Card,Jaipur,120
+ORD00085,2025-04-20,CUST0066,Bed Sheet Set,Home,1,30,Cash on Delivery,Mumbai,30
+ORD00086,2025-09-21,CUST0085,Perfume,Beauty,1,50,Net Banking,Pune,50
+ORD00087,2025-05-01,CUST0087,Bluetooth Speaker,Electronics,2,35,Debit Card,Bengaluru,70
+ORD00088,2025-01-24,CUST0032,Casual T-Shirt,Fashion,1,18,Cash on Delivery,Delhi,18
+ORD00089,2025-11-19,CUST0074,Bed Sheet Set,Home,1,30,Credit Card,Hyderabad,30
+ORD00090,2025-03-17,CUST0084,Bed Sheet Set,Home,1,30,UPI,Delhi,30
+ORD00091,2025-12-23,CUST0067,Coffee Maker,Home,1,60,Cash on Delivery,Patna,60
+ORD00092,2025-03-04,CUST0059,Desk Lamp,Home,1,22,Credit Card,Jaipur,22
+ORD00093,2025-10-14,CUST0077,Perfume,Beauty,1,50,Debit Card,Jaipur,50
+ORD00094,2025-09-16,CUST0055,Skincare Kit,Beauty,2,28,Net Banking,Jaipur,56
+ORD00095,2025-09-01,CUST0058,Smart Watch,Electronics,2,80,Debit Card,Bengaluru,160
+ORD00096,2025-09-24,CUST0063,Perfume,Beauty,1,50,Credit Card,Kolkata,50
+ORD00097,2025-05-27,CUST0031,Bed Sheet Set,Home,1,30,Debit Card,Pune,30
+ORD00098,2025-02-11,CUST0018,Sneakers,Fashion,3,55,Credit Card,Bengaluru,165
+ORD00099,2025-12-28,CUST0028,Coffee Maker,Home,2,60,UPI,Hyderabad,120
+ORD00100,2025-08-27,CUST0054,Coffee Maker,Home,1,60,UPI,Bengaluru,60
+ORD00101,2025-10-27,CUST0090,Coffee Maker,Home,1,60,UPI,Hyderabad,60
+ORD00102,2025-06-30,CUST0039,Bed Sheet Set,Home,1,30,Cash on Delivery,Hyderabad,30
+ORD00103,2025-10-07,CUST0103,Desk Lamp,Home,2,22,Net Banking,Bengaluru,44
+ORD00104,2025-08-12,CUST0063,Bed Sheet Set,Home,1,30,UPI,Hyderabad,30
+ORD00105,2025-07-27,CUST0093,Sneakers,Fashion,2,55,Credit Card,Jaipur,110
+ORD00106,2025-10-01,CUST0004,Smart Watch,Electronics,4,80,Cash on Delivery,Patna,320
+ORD00107,2025-03-11,CUST0111,Bluetooth Speaker,Electronics,2,35,Cash on Delivery,Mumbai,70
+ORD00108,2025-06-17,CUST0028,Wireless Headphones,Electronics,1,45,Cash on Delivery,Pune,45
+ORD00109,2025-07-14,CUST0036,Sneakers,Fashion,2,55,Cash on Delivery,Kolkata,110
+ORD00110,2025-10-04,CUST0007,Bluetooth Speaker,Electronics,1,35,Debit Card,Bengaluru,35
+ORD00111,2025-11-30,CUST0006,Perfume,Beauty,1,50,UPI,Bengaluru,50
+ORD00112,2025-11-15,CUST0020,Casual T-Shirt,Fashion,3,18,Credit Card,Mumbai,54
+ORD00113,2025-10-16,CUST0028,Bed Sheet Set,Home,2,30,Cash on Delivery,Kolkata,60
+ORD00114,2025-11-07,CUST0096,Sneakers,Fashion,1,55,UPI,Mumbai,55
+ORD00115,2025-01-14,CUST0119,Jeans,Fashion,1,40,Debit Card,Hyderabad,40
+ORD00116,2025-04-12,CUST0010,Coffee Maker,Home,3,60,Net Banking,Bengaluru,180
+ORD00117,2025-06-04,CUST0109,Bluetooth Speaker,Electronics,2,35,Net Banking,Delhi,70
+ORD00118,2025-06-27,CUST0069,Skincare Kit,Beauty,2,28,Cash on Delivery,Pune,56
+ORD00119,2025-06-24,CUST0002,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Jaipur,35
+ORD00120,2025-07-05,CUST0082,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Mumbai,35
+ORD00121,2025-09-25,CUST0084,Coffee Maker,Home,1,60,Debit Card,Jaipur,60
+ORD00122,2025-10-31,CUST0035,Bed Sheet Set,Home,1,30,Debit Card,Bengaluru,30
+ORD00123,2025-08-19,CUST0032,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Hyderabad,35
+ORD00124,2025-06-16,CUST0024,Sneakers,Fashion,1,55,Cash on Delivery,Bengaluru,55
+ORD00125,2025-06-24,CUST0036,Sneakers,Fashion,2,55,Net Banking,Kolkata,110
+ORD00126,2025-04-08,CUST0011,Desk Lamp,Home,1,22,Credit Card,Hyderabad,22
+ORD00127,2025-05-04,CUST0089,Bed Sheet Set,Home,2,30,Cash on Delivery,Jaipur,60
+ORD00128,2025-02-17,CUST0038,Bed Sheet Set,Home,2,30,Credit Card,Hyderabad,60
+ORD00129,2025-12-06,CUST0075,Yoga Mat,Sports,1,25,Debit Card,Jaipur,25
+ORD00130,2025-08-06,CUST0096,Desk Lamp,Home,1,22,Net Banking,Pune,22
+ORD00131,2025-05-19,CUST0040,Sneakers,Fashion,2,55,Debit Card,Bengaluru,110
+ORD00132,2025-06-11,CUST0016,Bluetooth Speaker,Electronics,2,35,Net Banking,Mumbai,70
+ORD00133,2025-09-05,CUST0036,Casual T-Shirt,Fashion,1,18,Net Banking,Kolkata,18
+ORD00134,2025-06-01,CUST0030,Bluetooth Speaker,Electronics,3,35,Debit Card,Mumbai,105
+ORD00135,2025-10-01,CUST0017,Jeans,Fashion,1,40,Debit Card,Patna,40
+ORD00136,2025-12-24,CUST0017,Wireless Headphones,Electronics,2,45,Cash on Delivery,Delhi,90
+ORD00137,2025-08-29,CUST0062,Wireless Headphones,Electronics,2,45,Cash on Delivery,Pune,90
+ORD00138,2025-05-10,CUST0111,Smart Watch,Electronics,4,80,Cash on Delivery,Delhi,320
+ORD00139,2025-02-07,CUST0074,Bluetooth Speaker,Electronics,1,35,UPI,Mumbai,35
+ORD00140,2025-06-05,CUST0011,Smart Watch,Electronics,2,80,Credit Card,Delhi,160
+ORD00141,2025-11-07,CUST0077,Desk Lamp,Home,2,22,Net Banking,Bengaluru,44
+ORD00142,2025-08-15,CUST0039,Desk Lamp,Home,1,22,Net Banking,Hyderabad,22
+ORD00143,2025-01-31,CUST0079,Jeans,Fashion,2,40,UPI,Bengaluru,80
+ORD00144,2025-12-05,CUST0011,Perfume,Beauty,1,50,Credit Card,Bengaluru,50
+ORD00145,2025-03-22,CUST0001,Smart Watch,Electronics,2,80,Cash on Delivery,Jaipur,160
+ORD00146,2025-05-30,CUST0005,Yoga Mat,Sports,2,25,Credit Card,Kolkata,50
+ORD00147,2025-08-21,CUST0010,Yoga Mat,Sports,1,25,Credit Card,Kolkata,25
+ORD00148,2025-04-12,CUST0055,Perfume,Beauty,2,50,UPI,Bengaluru,100
+ORD00149,2025-05-17,CUST0106,Perfume,Beauty,1,50,Credit Card,Delhi,50
+ORD00150,2025-06-07,CUST0077,Wireless Headphones,Electronics,1,45,Net Banking,Kolkata,45
+ORD00151,2025-12-19,CUST0039,Bed Sheet Set,Home,1,30,Cash on Delivery,Kolkata,30
+ORD00152,2025-08-13,CUST0011,Desk Lamp,Home,1,22,Net Banking,Patna,22
+ORD00153,2025-11-06,CUST0033,Coffee Maker,Home,2,60,UPI,Delhi,120
+ORD00154,2025-10-22,CUST0076,Casual T-Shirt,Fashion,4,18,UPI,Kolkata,72
+ORD00155,2025-03-31,CUST0061,Skincare Kit,Beauty,1,28,Net Banking,Jaipur,28
+ORD00156,2025-10-27,CUST0056,Jeans,Fashion,1,40,Cash on Delivery,Delhi,40
+ORD00157,2025-06-20,CUST0042,Bed Sheet Set,Home,1,30,UPI,Mumbai,30
+ORD00158,2025-09-11,CUST0037,Sneakers,Fashion,1,55,Cash on Delivery,Patna,55
+ORD00159,2025-05-10,CUST0042,Bed Sheet Set,Home,1,30,UPI,Hyderabad,30
+ORD00160,2025-01-01,CUST0085,Desk Lamp,Home,2,22,Net Banking,Jaipur,44
+ORD00161,2025-09-23,CUST0047,Coffee Maker,Home,1,60,Net Banking,Jaipur,60
+ORD00162,2025-01-27,CUST0027,Perfume,Beauty,1,50,Debit Card,Mumbai,50
+ORD00163,2025-12-24,CUST0063,Jeans,Fashion,1,40,UPI,Patna,40
+ORD00164,2025-05-03,CUST0091,Perfume,Beauty,2,50,Credit Card,Kolkata,100
+ORD00165,2025-07-28,CUST0012,Desk Lamp,Home,1,22,Credit Card,Delhi,22
+ORD00166,2025-11-28,CUST0107,Bed Sheet Set,Home,3,30,Credit Card,Jaipur,90
+ORD00167,2025-12-28,CUST0035,Yoga Mat,Sports,1,25,Cash on Delivery,Jaipur,25
+ORD00168,2025-10-10,CUST0019,Bed Sheet Set,Home,1,30,Cash on Delivery,Bengaluru,30
+ORD00169,2025-03-11,CUST0111,Skincare Kit,Beauty,1,28,UPI,Kolkata,28
+ORD00170,2025-09-17,CUST0035,Coffee Maker,Home,1,60,UPI,Kolkata,60
+ORD00171,2025-10-28,CUST0075,Yoga Mat,Sports,1,25,Cash on Delivery,Mumbai,25
+ORD00172,2025-06-26,CUST0043,Bed Sheet Set,Home,1,30,Net Banking,Hyderabad,30
+ORD00173,2025-04-07,CUST0090,Bed Sheet Set,Home,3,30,Credit Card,Hyderabad,90
+ORD00174,2025-07-30,CUST0006,Casual T-Shirt,Fashion,3,18,Debit Card,Jaipur,54
+ORD00175,2025-07-15,CUST0050,Yoga Mat,Sports,3,25,Credit Card,Jaipur,75
+ORD00176,2025-10-30,CUST0043,Wireless Headphones,Electronics,1,45,UPI,Jaipur,45
+ORD00177,2025-08-22,CUST0002,Bluetooth Speaker,Electronics,1,35,Credit Card,Hyderabad,35
+ORD00178,2025-02-08,CUST0061,Perfume,Beauty,4,50,Debit Card,Pune,200
+ORD00179,2025-11-29,CUST0011,Skincare Kit,Beauty,2,28,Debit Card,Hyderabad,56
+ORD00180,2025-09-07,CUST0112,Sneakers,Fashion,2,55,Net Banking,Patna,110
+ORD00181,2025-11-20,CUST0088,Skincare Kit,Beauty,1,28,Debit Card,Bengaluru,28
+ORD00182,2025-02-20,CUST0098,Yoga Mat,Sports,1,25,UPI,Jaipur,25
+ORD00183,2025-01-15,CUST0006,Smart Watch,Electronics,2,80,Debit Card,Patna,160
+ORD00184,2025-08-09,CUST0019,Jeans,Fashion,1,40,Credit Card,Hyderabad,40
+ORD00185,2025-04-03,CUST0022,Skincare Kit,Beauty,2,28,Credit Card,Delhi,56
+ORD00186,2025-11-14,CUST0088,Skincare Kit,Beauty,3,28,Credit Card,Jaipur,84
+ORD00187,2025-08-25,CUST0082,Skincare Kit,Beauty,1,28,Debit Card,Jaipur,28
+ORD00188,2025-08-27,CUST0116,Jeans,Fashion,2,40,Debit Card,Mumbai,80
+ORD00189,2025-06-26,CUST0076,Bluetooth Speaker,Electronics,1,35,Debit Card,Hyderabad,35
+ORD00190,2025-06-04,CUST0026,Yoga Mat,Sports,1,25,Cash on Delivery,Jaipur,25
+ORD00191,2025-10-20,CUST0046,Bluetooth Speaker,Electronics,1,35,Net Banking,Kolkata,35
+ORD00192,2025-12-04,CUST0051,Yoga Mat,Sports,1,25,Debit Card,Patna,25
+ORD00193,2025-01-26,CUST0117,Skincare Kit,Beauty,3,28,Net Banking,Jaipur,84
+ORD00194,2025-04-28,CUST0078,Jeans,Fashion,2,40,Debit Card,Bengaluru,80
+ORD00195,2025-05-09,CUST0087,Perfume,Beauty,1,50,Credit Card,Delhi,50
+ORD00196,2025-06-08,CUST0101,Perfume,Beauty,2,50,Cash on Delivery,Patna,100
+ORD00197,2025-03-09,CUST0012,Skincare Kit,Beauty,1,28,Debit Card,Pune,28
+ORD00198,2025-04-13,CUST0017,Yoga Mat,Sports,1,25,Net Banking,Pune,25
+ORD00199,2025-05-20,CUST0107,Desk Lamp,Home,1,22,Credit Card,Kolkata,22
+ORD00200,2025-06-01,CUST0096,Bed Sheet Set,Home,4,30,Debit Card,Delhi,120
+ORD00201,2025-03-14,CUST0097,Bed Sheet Set,Home,4,30,Credit Card,Hyderabad,120
+ORD00202,2025-07-22,CUST0002,Desk Lamp,Home,1,22,Debit Card,Delhi,22
+ORD00203,2025-12-11,CUST0034,Bed Sheet Set,Home,1,30,Net Banking,Hyderabad,30
+ORD00204,2025-02-25,CUST0087,Perfume,Beauty,3,50,Credit Card,Jaipur,150
+ORD00205,2025-10-15,CUST0042,Wireless Headphones,Electronics,2,45,Net Banking,Bengaluru,90
+ORD00206,2025-08-26,CUST0117,Perfume,Beauty,1,50,Debit Card,Hyderabad,50
+ORD00207,2025-01-20,CUST0039,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Delhi,35
+ORD00208,2025-10-03,CUST0018,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Jaipur,35
+ORD00209,2025-12-23,CUST0070,Sneakers,Fashion,2,55,Cash on Delivery,Mumbai,110
+ORD00210,2025-09-08,CUST0079,Coffee Maker,Home,2,60,Cash on Delivery,Kolkata,120
+ORD00211,2025-04-22,CUST0057,Wireless Headphones,Electronics,2,45,Cash on Delivery,Bengaluru,90
+ORD00212,2025-12-18,CUST0048,Sneakers,Fashion,1,55,Net Banking,Pune,55
+ORD00213,2025-04-08,CUST0016,Wireless Headphones,Electronics,1,45,Cash on Delivery,Delhi,45
+ORD00214,2025-11-24,CUST0077,Perfume,Beauty,1,50,UPI,Patna,50
+ORD00215,2025-03-06,CUST0101,Sneakers,Fashion,1,55,Net Banking,Bengaluru,55
+ORD00216,2025-10-11,CUST0027,Bluetooth Speaker,Electronics,2,35,Net Banking,Bengaluru,70
+ORD00217,2025-03-17,CUST0101,Casual T-Shirt,Fashion,1,18,Net Banking,Patna,18
+ORD00218,2025-03-16,CUST0017,Jeans,Fashion,3,40,Net Banking,Kolkata,120
+ORD00219,2025-01-14,CUST0017,Smart Watch,Electronics,1,80,UPI,Pune,80
+ORD00220,2025-01-09,CUST0023,Casual T-Shirt,Fashion,2,18,Debit Card,Patna,36
+ORD00221,2025-09-27,CUST0015,Smart Watch,Electronics,2,80,UPI,Jaipur,160
+ORD00222,2025-09-20,CUST0076,Bed Sheet Set,Home,2,30,UPI,Jaipur,60
+ORD00223,2025-11-11,CUST0006,Desk Lamp,Home,1,22,Net Banking,Kolkata,22
+ORD00224,2025-01-16,CUST0008,Bed Sheet Set,Home,2,30,Cash on Delivery,Hyderabad,60
+ORD00225,2025-09-09,CUST0092,Coffee Maker,Home,2,60,Cash on Delivery,Delhi,120
+ORD00226,2025-03-17,CUST0009,Bluetooth Speaker,Electronics,1,35,Credit Card,Kolkata,35
+ORD00227,2025-10-08,CUST0092,Skincare Kit,Beauty,2,28,Debit Card,Hyderabad,56
+ORD00228,2025-08-21,CUST0065,Skincare Kit,Beauty,1,28,Net Banking,Hyderabad,28
+ORD00229,2025-02-28,CUST0110,Bluetooth Speaker,Electronics,2,35,Net Banking,Bengaluru,70
+ORD00230,2025-04-27,CUST0053,Coffee Maker,Home,1,60,Debit Card,Jaipur,60
+ORD00231,2025-02-18,CUST0041,Coffee Maker,Home,1,60,Cash on Delivery,Pune,60
+ORD00232,2025-03-20,CUST0088,Perfume,Beauty,1,50,Cash on Delivery,Delhi,50
+ORD00233,2025-02-17,CUST0056,Bluetooth Speaker,Electronics,3,35,UPI,Pune,105
+ORD00234,2025-10-28,CUST0072,Smart Watch,Electronics,2,80,Net Banking,Pune,160
+ORD00235,2025-07-01,CUST0112,Perfume,Beauty,1,50,Cash on Delivery,Patna,50
+ORD00236,2025-06-30,CUST0014,Jeans,Fashion,2,40,Net Banking,Bengaluru,80
+ORD00237,2025-04-25,CUST0109,Smart Watch,Electronics,2,80,UPI,Pune,160
+ORD00238,2025-05-23,CUST0074,Desk Lamp,Home,1,22,Credit Card,Hyderabad,22
+ORD00239,2025-11-15,CUST0079,Desk Lamp,Home,4,22,Net Banking,Patna,88
+ORD00240,2025-12-22,CUST0035,Skincare Kit,Beauty,3,28,UPI,Mumbai,84
+ORD00241,2025-06-08,CUST0118,Jeans,Fashion,2,40,Debit Card,Pune,80
+ORD00242,2025-03-15,CUST0073,Wireless Headphones,Electronics,1,45,Cash on Delivery,Delhi,45
+ORD00243,2025-01-16,CUST0012,Smart Watch,Electronics,2,80,Net Banking,Bengaluru,160
+ORD00244,2025-06-24,CUST0021,Coffee Maker,Home,1,60,Debit Card,Kolkata,60
+ORD00245,2025-10-18,CUST0077,Yoga Mat,Sports,1,25,UPI,Patna,25
+ORD00246,2025-11-13,CUST0007,Smart Watch,Electronics,1,80,UPI,Kolkata,80
+ORD00247,2025-09-06,CUST0078,Bed Sheet Set,Home,2,30,Cash on Delivery,Hyderabad,60
+ORD00248,2025-09-20,CUST0015,Jeans,Fashion,1,40,Debit Card,Hyderabad,40
+ORD00249,2025-12-14,CUST0076,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Kolkata,35
+ORD00250,2025-11-03,CUST0008,Wireless Headphones,Electronics,1,45,UPI,Bengaluru,45
+ORD00251,2025-03-12,CUST0098,Jeans,Fashion,3,40,Debit Card,Kolkata,120
+ORD00252,2025-09-12,CUST0096,Sneakers,Fashion,1,55,Cash on Delivery,Mumbai,55
+ORD00253,2025-12-27,CUST0030,Smart Watch,Electronics,1,80,Net Banking,Pune,80
+ORD00254,2025-01-22,CUST0056,Bluetooth Speaker,Electronics,1,35,UPI,Jaipur,35
+ORD00255,2025-10-22,CUST0055,Bluetooth Speaker,Electronics,3,35,Net Banking,Hyderabad,105
+ORD00256,2025-05-29,CUST0015,Yoga Mat,Sports,2,25,Cash on Delivery,Patna,50
+ORD00257,2025-11-13,CUST0059,Sneakers,Fashion,1,55,Debit Card,Delhi,55
+ORD00258,2025-05-05,CUST0056,Coffee Maker,Home,3,60,Net Banking,Hyderabad,180
+ORD00259,2025-06-08,CUST0096,Desk Lamp,Home,1,22,Debit Card,Bengaluru,22
+ORD00260,2025-02-09,CUST0066,Sneakers,Fashion,2,55,UPI,Bengaluru,110
+ORD00261,2025-11-27,CUST0105,Sneakers,Fashion,1,55,Credit Card,Bengaluru,55
+ORD00262,2025-04-12,CUST0023,Bluetooth Speaker,Electronics,1,35,Net Banking,Mumbai,35
+ORD00263,2025-11-18,CUST0064,Perfume,Beauty,1,50,Cash on Delivery,Jaipur,50
+ORD00264,2025-10-17,CUST0083,Perfume,Beauty,3,50,Net Banking,Pune,150
+ORD00265,2025-08-14,CUST0009,Perfume,Beauty,1,50,Cash on Delivery,Jaipur,50
+ORD00266,2025-05-21,CUST0076,Perfume,Beauty,1,50,UPI,Pune,50
+ORD00267,2025-08-25,CUST0058,Desk Lamp,Home,1,22,UPI,Patna,22
+ORD00268,2025-02-09,CUST0083,Sneakers,Fashion,3,55,UPI,Hyderabad,165
+ORD00269,2025-01-22,CUST0058,Bed Sheet Set,Home,2,30,Net Banking,Bengaluru,60
+ORD00270,2025-09-14,CUST0020,Sneakers,Fashion,2,55,UPI,Jaipur,110
+ORD00271,2025-06-25,CUST0092,Bluetooth Speaker,Electronics,2,35,UPI,Mumbai,70
+ORD00272,2025-08-13,CUST0057,Wireless Headphones,Electronics,1,45,Net Banking,Mumbai,45
+ORD00273,2025-05-25,CUST0050,Sneakers,Fashion,1,55,Cash on Delivery,Pune,55
+ORD00274,2025-11-20,CUST0083,Perfume,Beauty,2,50,Debit Card,Delhi,100
+ORD00275,2025-12-14,CUST0050,Sneakers,Fashion,1,55,Debit Card,Kolkata,55
+ORD00276,2025-11-05,CUST0112,Yoga Mat,Sports,3,25,Credit Card,Pune,75
+ORD00277,2025-03-14,CUST0118,Bluetooth Speaker,Electronics,2,35,Debit Card,Kolkata,70
+ORD00278,2025-07-20,CUST0017,Perfume,Beauty,2,50,Net Banking,Delhi,100
+ORD00279,2025-11-26,CUST0102,Jeans,Fashion,2,40,Debit Card,Mumbai,80
+ORD00280,2025-12-17,CUST0117,Perfume,Beauty,2,50,Net Banking,Delhi,100
+ORD00281,2025-09-18,CUST0047,Perfume,Beauty,2,50,UPI,Pune,100
+ORD00282,2025-04-20,CUST0044,Jeans,Fashion,1,40,Cash on Delivery,Bengaluru,40
+ORD00283,2025-03-21,CUST0010,Casual T-Shirt,Fashion,4,18,Debit Card,Delhi,72
+ORD00284,2025-09-27,CUST0005,Desk Lamp,Home,2,22,Debit Card,Mumbai,44
+ORD00285,2025-03-25,CUST0024,Skincare Kit,Beauty,1,28,Net Banking,Mumbai,28
+ORD00286,2025-07-30,CUST0047,Yoga Mat,Sports,1,25,Credit Card,Jaipur,25
+ORD00287,2025-08-18,CUST0030,Skincare Kit,Beauty,1,28,Net Banking,Bengaluru,28
+ORD00288,2025-08-29,CUST0116,Jeans,Fashion,4,40,Credit Card,Pune,160
+ORD00289,2025-08-14,CUST0060,Perfume,Beauty,3,50,Debit Card,Hyderabad,150
+ORD00290,2025-03-24,CUST0105,Desk Lamp,Home,1,22,Credit Card,Mumbai,22
+ORD00291,2025-09-04,CUST0112,Jeans,Fashion,1,40,Debit Card,Delhi,40
+ORD00292,2025-03-05,CUST0037,Yoga Mat,Sports,3,25,UPI,Mumbai,75
+ORD00293,2025-09-20,CUST0019,Jeans,Fashion,1,40,Cash on Delivery,Delhi,40
+ORD00294,2025-06-28,CUST0120,Casual T-Shirt,Fashion,2,18,UPI,Hyderabad,36
+ORD00295,2025-07-11,CUST0031,Wireless Headphones,Electronics,1,45,Cash on Delivery,Delhi,45
+ORD00296,2025-06-13,CUST0120,Sneakers,Fashion,1,55,UPI,Pune,55
+ORD00297,2025-05-27,CUST0118,Smart Watch,Electronics,1,80,Cash on Delivery,Mumbai,80
+ORD00298,2025-11-12,CUST0001,Yoga Mat,Sports,1,25,UPI,Patna,25
+ORD00299,2025-03-18,CUST0071,Jeans,Fashion,1,40,Net Banking,Hyderabad,40
+ORD00300,2025-05-02,CUST0039,Bluetooth Speaker,Electronics,2,35,UPI,Patna,70
+ORD00301,2025-11-15,CUST0059,Casual T-Shirt,Fashion,1,18,UPI,Delhi,18
+ORD00302,2025-01-09,CUST0081,Bed Sheet Set,Home,2,30,Net Banking,Bengaluru,60
+ORD00303,2025-08-08,CUST0001,Yoga Mat,Sports,1,25,Net Banking,Pune,25
+ORD00304,2025-04-06,CUST0086,Casual T-Shirt,Fashion,2,18,UPI,Pune,36
+ORD00305,2025-10-06,CUST0065,Bluetooth Speaker,Electronics,4,35,Net Banking,Patna,140
+ORD00306,2025-01-23,CUST0082,Coffee Maker,Home,3,60,Cash on Delivery,Pune,180
+ORD00307,2025-07-02,CUST0101,Jeans,Fashion,2,40,UPI,Pune,80
+ORD00308,2025-11-18,CUST0014,Casual T-Shirt,Fashion,2,18,Net Banking,Pune,36
+ORD00309,2025-10-07,CUST0044,Smart Watch,Electronics,1,80,Credit Card,Jaipur,80
+ORD00310,2025-04-04,CUST0104,Yoga Mat,Sports,1,25,Credit Card,Delhi,25
+ORD00311,2025-08-23,CUST0005,Yoga Mat,Sports,2,25,Debit Card,Bengaluru,50
+ORD00312,2025-01-22,CUST0041,Wireless Headphones,Electronics,2,45,Debit Card,Hyderabad,90
+ORD00313,2025-01-19,CUST0097,Desk Lamp,Home,1,22,Credit Card,Kolkata,22
+ORD00314,2025-01-25,CUST0111,Sneakers,Fashion,3,55,Debit Card,Kolkata,165
+ORD00315,2025-08-12,CUST0114,Bluetooth Speaker,Electronics,2,35,Cash on Delivery,Jaipur,70
+ORD00316,2025-04-06,CUST0064,Coffee Maker,Home,1,60,Cash on Delivery,Pune,60
+ORD00317,2025-02-12,CUST0094,Desk Lamp,Home,1,22,Cash on Delivery,Delhi,22
+ORD00318,2025-04-03,CUST0070,Coffee Maker,Home,2,60,Debit Card,Pune,120
+ORD00319,2025-12-05,CUST0038,Bluetooth Speaker,Electronics,1,35,Debit Card,Jaipur,35
+ORD00320,2025-03-27,CUST0089,Skincare Kit,Beauty,2,28,Cash on Delivery,Pune,56
+ORD00321,2025-06-30,CUST0079,Bed Sheet Set,Home,1,30,Cash on Delivery,Kolkata,30
+ORD00322,2025-01-30,CUST0010,Perfume,Beauty,4,50,Cash on Delivery,Pune,200
+ORD00323,2025-12-14,CUST0021,Desk Lamp,Home,2,22,UPI,Mumbai,44
+ORD00324,2025-08-13,CUST0005,Skincare Kit,Beauty,2,28,Credit Card,Delhi,56
+ORD00325,2025-07-07,CUST0047,Casual T-Shirt,Fashion,2,18,Cash on Delivery,Patna,36
+ORD00326,2025-08-19,CUST0048,Skincare Kit,Beauty,1,28,Debit Card,Jaipur,28
+ORD00327,2025-09-29,CUST0047,Bluetooth Speaker,Electronics,2,35,Cash on Delivery,Pune,70
+ORD00328,2025-02-28,CUST0004,Perfume,Beauty,1,50,Credit Card,Jaipur,50
+ORD00329,2025-10-15,CUST0016,Desk Lamp,Home,1,22,Debit Card,Kolkata,22
+ORD00330,2025-11-10,CUST0037,Yoga Mat,Sports,1,25,Cash on Delivery,Bengaluru,25
+ORD00331,2025-02-07,CUST0058,Bluetooth Speaker,Electronics,1,35,Credit Card,Jaipur,35
+ORD00332,2025-06-13,CUST0086,Bluetooth Speaker,Electronics,2,35,Debit Card,Delhi,70
+ORD00333,2025-06-03,CUST0109,Desk Lamp,Home,1,22,Credit Card,Mumbai,22
+ORD00334,2025-03-04,CUST0026,Sneakers,Fashion,1,55,Credit Card,Bengaluru,55
+ORD00335,2025-10-11,CUST0074,Bed Sheet Set,Home,1,30,Debit Card,Jaipur,30
+ORD00336,2025-02-14,CUST0009,Desk Lamp,Home,1,22,Debit Card,Hyderabad,22
+ORD00337,2025-09-27,CUST0053,Yoga Mat,Sports,2,25,Cash on Delivery,Delhi,50
+ORD00338,2025-11-25,CUST0010,Smart Watch,Electronics,4,80,Cash on Delivery,Jaipur,320
+ORD00339,2025-03-07,CUST0113,Perfume,Beauty,1,50,Net Banking,Mumbai,50
+ORD00340,2025-01-29,CUST0107,Smart Watch,Electronics,1,80,UPI,Mumbai,80
+ORD00341,2025-06-15,CUST0120,Jeans,Fashion,1,40,Credit Card,Pune,40
+ORD00342,2025-02-10,CUST0033,Desk Lamp,Home,3,22,Credit Card,Kolkata,66
+ORD00343,2025-11-11,CUST0069,Smart Watch,Electronics,2,80,UPI,Mumbai,160
+ORD00344,2025-03-20,CUST0022,Skincare Kit,Beauty,3,28,Net Banking,Pune,84
+ORD00345,2025-01-15,CUST0011,Skincare Kit,Beauty,1,28,UPI,Kolkata,28
+ORD00346,2025-10-20,CUST0054,Perfume,Beauty,1,50,Net Banking,Patna,50
+ORD00347,2025-10-07,CUST0038,Bed Sheet Set,Home,3,30,Debit Card,Jaipur,90
+ORD00348,2025-12-17,CUST0052,Casual T-Shirt,Fashion,2,18,Debit Card,Jaipur,36
+ORD00349,2025-03-22,CUST0057,Bluetooth Speaker,Electronics,2,35,Cash on Delivery,Jaipur,70
+ORD00350,2025-11-07,CUST0019,Bed Sheet Set,Home,1,30,Debit Card,Pune,30
+ORD00351,2025-06-26,CUST0052,Yoga Mat,Sports,4,25,Credit Card,Pune,100
+ORD00352,2025-06-13,CUST0031,Desk Lamp,Home,2,22,Cash on Delivery,Delhi,44
+ORD00353,2025-03-14,CUST0013,Jeans,Fashion,1,40,UPI,Kolkata,40
+ORD00354,2025-08-03,CUST0032,Coffee Maker,Home,3,60,Credit Card,Pune,180
+ORD00355,2025-04-08,CUST0098,Skincare Kit,Beauty,2,28,Credit Card,Jaipur,56
+ORD00356,2025-06-07,CUST0064,Desk Lamp,Home,1,22,UPI,Delhi,22
+ORD00357,2025-05-04,CUST0028,Coffee Maker,Home,1,60,Net Banking,Pune,60
+ORD00358,2025-09-11,CUST0077,Wireless Headphones,Electronics,1,45,Cash on Delivery,Kolkata,45
+ORD00359,2025-02-25,CUST0056,Desk Lamp,Home,1,22,Credit Card,Kolkata,22
+ORD00360,2025-07-26,CUST0047,Yoga Mat,Sports,1,25,UPI,Hyderabad,25
+ORD00361,2025-04-10,CUST0047,Wireless Headphones,Electronics,2,45,Net Banking,Kolkata,90
+ORD00362,2025-08-19,CUST0098,Bluetooth Speaker,Electronics,1,35,Net Banking,Kolkata,35
+ORD00363,2025-03-02,CUST0017,Skincare Kit,Beauty,2,28,UPI,Hyderabad,56
+ORD00364,2025-06-23,CUST0072,Sneakers,Fashion,2,55,Debit Card,Mumbai,110
+ORD00365,2025-07-25,CUST0065,Casual T-Shirt,Fashion,2,18,UPI,Patna,36
+ORD00366,2025-06-20,CUST0103,Wireless Headphones,Electronics,1,45,Cash on Delivery,Jaipur,45
+ORD00367,2025-09-21,CUST0018,Smart Watch,Electronics,2,80,Debit Card,Pune,160
+ORD00368,2025-11-12,CUST0095,Smart Watch,Electronics,1,80,Debit Card,Pune,80
+ORD00369,2025-09-30,CUST0063,Desk Lamp,Home,2,22,Net Banking,Kolkata,44
+ORD00370,2025-07-08,CUST0043,Bed Sheet Set,Home,2,30,UPI,Hyderabad,60
+ORD00371,2025-12-19,CUST0081,Skincare Kit,Beauty,1,28,UPI,Jaipur,28
+ORD00372,2025-10-24,CUST0074,Jeans,Fashion,4,40,Credit Card,Patna,160
+ORD00373,2025-09-26,CUST0081,Skincare Kit,Beauty,1,28,Net Banking,Hyderabad,28
+ORD00374,2025-05-05,CUST0005,Smart Watch,Electronics,2,80,Net Banking,Delhi,160
+ORD00375,2025-06-10,CUST0054,Casual T-Shirt,Fashion,1,18,Credit Card,Hyderabad,18
+ORD00376,2025-09-14,CUST0100,Yoga Mat,Sports,1,25,Net Banking,Jaipur,25
+ORD00377,2025-12-28,CUST0018,Yoga Mat,Sports,2,25,Net Banking,Bengaluru,50
+ORD00378,2025-12-06,CUST0062,Desk Lamp,Home,1,22,Net Banking,Hyderabad,22
+ORD00379,2025-08-24,CUST0117,Sneakers,Fashion,4,55,Net Banking,Pune,220
+ORD00380,2025-12-15,CUST0083,Desk Lamp,Home,1,22,Debit Card,Jaipur,22
+ORD00381,2025-05-23,CUST0072,Casual T-Shirt,Fashion,4,18,Debit Card,Bengaluru,72
+ORD00382,2025-12-27,CUST0027,Jeans,Fashion,2,40,Cash on Delivery,Pune,80
+ORD00383,2025-05-21,CUST0037,Bed Sheet Set,Home,1,30,UPI,Hyderabad,30
+ORD00384,2025-03-16,CUST0038,Coffee Maker,Home,2,60,UPI,Kolkata,120
+ORD00385,2025-08-15,CUST0084,Yoga Mat,Sports,1,25,Debit Card,Jaipur,25
+ORD00386,2025-10-03,CUST0035,Casual T-Shirt,Fashion,1,18,Net Banking,Kolkata,18
+ORD00387,2025-10-28,CUST0031,Smart Watch,Electronics,1,80,Credit Card,Patna,80
+ORD00388,2025-04-26,CUST0082,Perfume,Beauty,3,50,Credit Card,Patna,150
+ORD00389,2025-08-30,CUST0013,Bluetooth Speaker,Electronics,1,35,Credit Card,Patna,35
+ORD00390,2025-03-22,CUST0053,Desk Lamp,Home,4,22,Cash on Delivery,Jaipur,88
+ORD00391,2025-05-28,CUST0042,Perfume,Beauty,1,50,Debit Card,Patna,50
+ORD00392,2025-04-29,CUST0069,Bluetooth Speaker,Electronics,2,35,UPI,Mumbai,70
+ORD00393,2025-04-01,CUST0120,Coffee Maker,Home,3,60,UPI,Hyderabad,180
+ORD00394,2025-05-29,CUST0113,Bed Sheet Set,Home,1,30,UPI,Patna,30
+ORD00395,2025-02-24,CUST0119,Jeans,Fashion,2,40,Debit Card,Kolkata,80
+ORD00396,2025-10-06,CUST0068,Bed Sheet Set,Home,4,30,Cash on Delivery,Mumbai,120
+ORD00397,2025-04-09,CUST0104,Desk Lamp,Home,1,22,UPI,Pune,22
+ORD00398,2025-11-28,CUST0033,Smart Watch,Electronics,2,80,Credit Card,Patna,160
+ORD00399,2025-06-01,CUST0073,Yoga Mat,Sports,1,25,Credit Card,Mumbai,25
+ORD00400,2025-07-27,CUST0106,Skincare Kit,Beauty,3,28,Cash on Delivery,Pune,84
+ORD00401,2025-02-18,CUST0024,Bluetooth Speaker,Electronics,1,35,Credit Card,Jaipur,35
+ORD00402,2025-01-04,CUST0034,Sneakers,Fashion,3,55,Cash on Delivery,Bengaluru,165
+ORD00403,2025-06-18,CUST0039,Bed Sheet Set,Home,2,30,Net Banking,Patna,60
+ORD00404,2025-12-21,CUST0031,Jeans,Fashion,2,40,UPI,Delhi,80
+ORD00405,2025-07-27,CUST0088,Bed Sheet Set,Home,1,30,Net Banking,Kolkata,30
+ORD00406,2025-06-01,CUST0048,Yoga Mat,Sports,1,25,Net Banking,Bengaluru,25
+ORD00407,2025-09-02,CUST0020,Casual T-Shirt,Fashion,4,18,Cash on Delivery,Pune,72
+ORD00408,2025-08-30,CUST0097,Coffee Maker,Home,2,60,Net Banking,Bengaluru,120
+ORD00409,2025-11-02,CUST0112,Casual T-Shirt,Fashion,2,18,UPI,Jaipur,36
+ORD00410,2025-02-09,CUST0118,Desk Lamp,Home,2,22,Net Banking,Delhi,44
+ORD00411,2025-09-16,CUST0026,Wireless Headphones,Electronics,2,45,Net Banking,Mumbai,90
+ORD00412,2025-09-24,CUST0057,Smart Watch,Electronics,1,80,UPI,Bengaluru,80
+ORD00413,2025-02-16,CUST0116,Yoga Mat,Sports,2,25,Net Banking,Jaipur,50
+ORD00414,2025-09-20,CUST0054,Wireless Headphones,Electronics,1,45,Cash on Delivery,Patna,45
+ORD00415,2025-06-07,CUST0093,Desk Lamp,Home,1,22,UPI,Hyderabad,22
+ORD00416,2025-04-22,CUST0075,Jeans,Fashion,2,40,UPI,Patna,80
+ORD00417,2025-02-02,CUST0070,Coffee Maker,Home,1,60,UPI,Delhi,60
+ORD00418,2025-07-29,CUST0024,Bed Sheet Set,Home,1,30,Credit Card,Hyderabad,30
+ORD00419,2025-07-15,CUST0058,Sneakers,Fashion,4,55,Cash on Delivery,Hyderabad,220
+ORD00420,2025-12-05,CUST0112,Bluetooth Speaker,Electronics,2,35,Net Banking,Mumbai,70
+ORD00421,2025-03-02,CUST0023,Perfume,Beauty,3,50,Net Banking,Hyderabad,150
+ORD00422,2025-04-25,CUST0107,Desk Lamp,Home,1,22,UPI,Patna,22
+ORD00423,2025-10-06,CUST0055,Jeans,Fashion,1,40,Net Banking,Hyderabad,40
+ORD00424,2025-06-27,CUST0020,Casual T-Shirt,Fashion,1,18,Debit Card,Bengaluru,18
+ORD00425,2025-01-17,CUST0104,Yoga Mat,Sports,2,25,Cash on Delivery,Patna,50
+ORD00426,2025-02-21,CUST0077,Casual T-Shirt,Fashion,1,18,UPI,Jaipur,18
+ORD00427,2025-01-25,CUST0032,Skincare Kit,Beauty,2,28,UPI,Hyderabad,56
+ORD00428,2025-04-22,CUST0097,Bed Sheet Set,Home,1,30,UPI,Mumbai,30
+ORD00429,2025-04-30,CUST0105,Desk Lamp,Home,4,22,Net Banking,Pune,88
+ORD00430,2025-12-11,CUST0105,Skincare Kit,Beauty,2,28,Debit Card,Bengaluru,56
+ORD00431,2025-12-05,CUST0067,Jeans,Fashion,3,40,Credit Card,Hyderabad,120
+ORD00432,2025-10-13,CUST0076,Jeans,Fashion,1,40,Credit Card,Hyderabad,40
+ORD00433,2025-06-26,CUST0083,Desk Lamp,Home,1,22,Cash on Delivery,Pune,22
+ORD00434,2025-03-18,CUST0039,Yoga Mat,Sports,1,25,Cash on Delivery,Mumbai,25
+ORD00435,2025-04-26,CUST0039,Desk Lamp,Home,1,22,Credit Card,Jaipur,22
+ORD00436,2025-08-02,CUST0072,Wireless Headphones,Electronics,2,45,Net Banking,Mumbai,90
+ORD00437,2025-04-15,CUST0043,Coffee Maker,Home,1,60,UPI,Jaipur,60
+ORD00438,2025-04-08,CUST0007,Sneakers,Fashion,1,55,Debit Card,Hyderabad,55
+ORD00439,2025-01-21,CUST0112,Perfume,Beauty,2,50,UPI,Bengaluru,100
+ORD00440,2025-10-14,CUST0028,Skincare Kit,Beauty,2,28,Cash on Delivery,Bengaluru,56
+ORD00441,2025-01-08,CUST0028,Sneakers,Fashion,1,55,Credit Card,Delhi,55
+ORD00442,2025-09-03,CUST0118,Yoga Mat,Sports,4,25,Credit Card,Bengaluru,100
+ORD00443,2025-10-10,CUST0042,Coffee Maker,Home,3,60,Debit Card,Hyderabad,180
+ORD00444,2025-07-03,CUST0040,Bed Sheet Set,Home,1,30,Debit Card,Pune,30
+ORD00445,2025-08-27,CUST0013,Desk Lamp,Home,3,22,Cash on Delivery,Pune,66
+ORD00446,2025-07-31,CUST0006,Casual T-Shirt,Fashion,1,18,Net Banking,Bengaluru,18
+ORD00447,2025-05-14,CUST0071,Yoga Mat,Sports,1,25,Net Banking,Hyderabad,25
+ORD00448,2025-06-18,CUST0030,Jeans,Fashion,1,40,Cash on Delivery,Bengaluru,40
+ORD00449,2025-12-17,CUST0044,Bed Sheet Set,Home,2,30,Debit Card,Jaipur,60
+ORD00450,2025-09-09,CUST0059,Yoga Mat,Sports,2,25,Credit Card,Pune,50
+ORD00451,2025-10-07,CUST0063,Smart Watch,Electronics,1,80,Credit Card,Patna,80
+ORD00452,2025-02-08,CUST0105,Desk Lamp,Home,1,22,UPI,Patna,22
+ORD00453,2025-11-19,CUST0030,Coffee Maker,Home,1,60,UPI,Mumbai,60
+ORD00454,2025-08-22,CUST0048,Wireless Headphones,Electronics,1,45,UPI,Jaipur,45
+ORD00455,2025-01-04,CUST0069,Perfume,Beauty,1,50,Net Banking,Hyderabad,50
+ORD00456,2025-05-21,CUST0069,Wireless Headphones,Electronics,1,45,Debit Card,Patna,45
+ORD00457,2025-12-12,CUST0056,Desk Lamp,Home,2,22,Credit Card,Delhi,44
+ORD00458,2025-05-04,CUST0025,Bluetooth Speaker,Electronics,1,35,Net Banking,Kolkata,35
+ORD00459,2025-07-23,CUST0011,Sneakers,Fashion,1,55,Debit Card,Hyderabad,55
+ORD00460,2025-12-23,CUST0029,Bed Sheet Set,Home,2,30,Debit Card,Delhi,60
+ORD00461,2025-11-29,CUST0098,Perfume,Beauty,4,50,UPI,Delhi,200
+ORD00462,2025-10-10,CUST0061,Coffee Maker,Home,1,60,UPI,Patna,60
+ORD00463,2025-09-13,CUST0109,Yoga Mat,Sports,1,25,Cash on Delivery,Pune,25
+ORD00464,2025-02-18,CUST0115,Skincare Kit,Beauty,4,28,Net Banking,Patna,112
+ORD00465,2025-12-21,CUST0114,Casual T-Shirt,Fashion,1,18,Net Banking,Jaipur,18
+ORD00466,2025-02-08,CUST0088,Jeans,Fashion,1,40,Debit Card,Patna,40
+ORD00467,2025-06-11,CUST0003,Smart Watch,Electronics,3,80,Credit Card,Mumbai,240
+ORD00468,2025-02-09,CUST0039,Yoga Mat,Sports,2,25,Credit Card,Bengaluru,50
+ORD00469,2025-07-19,CUST0087,Skincare Kit,Beauty,3,28,Net Banking,Pune,84
+ORD00470,2025-03-13,CUST0102,Coffee Maker,Home,2,60,UPI,Pune,120
+ORD00471,2025-04-29,CUST0108,Wireless Headphones,Electronics,1,45,UPI,Pune,45
+ORD00472,2025-11-01,CUST0051,Skincare Kit,Beauty,2,28,Debit Card,Patna,56
+ORD00473,2025-08-19,CUST0063,Perfume,Beauty,1,50,Credit Card,Pune,50
+ORD00474,2025-08-10,CUST0024,Desk Lamp,Home,3,22,Net Banking,Hyderabad,66
+ORD00475,2025-06-01,CUST0103,Bluetooth Speaker,Electronics,2,35,Credit Card,Delhi,70
+ORD00476,2025-07-14,CUST0092,Bluetooth Speaker,Electronics,1,35,Credit Card,Hyderabad,35
+ORD00477,2025-02-16,CUST0001,Sneakers,Fashion,1,55,Debit Card,Jaipur,55
+ORD00478,2025-02-22,CUST0017,Sneakers,Fashion,2,55,UPI,Mumbai,110
+ORD00479,2025-10-12,CUST0066,Coffee Maker,Home,1,60,Cash on Delivery,Delhi,60
+ORD00480,2025-10-11,CUST0012,Wireless Headphones,Electronics,1,45,Net Banking,Pune,45
+ORD00481,2025-07-31,CUST0050,Coffee Maker,Home,1,60,UPI,Bengaluru,60
+ORD00482,2025-12-17,CUST0049,Skincare Kit,Beauty,1,28,Credit Card,Mumbai,28
+ORD00483,2025-09-10,CUST0019,Jeans,Fashion,1,40,UPI,Mumbai,40
+ORD00484,2025-06-03,CUST0062,Coffee Maker,Home,1,60,UPI,Pune,60
+ORD00485,2025-11-17,CUST0064,Jeans,Fashion,3,40,Net Banking,Bengaluru,120
+ORD00486,2025-06-05,CUST0001,Bed Sheet Set,Home,1,30,Cash on Delivery,Pune,30
+ORD00487,2025-06-18,CUST0057,Skincare Kit,Beauty,1,28,Debit Card,Hyderabad,28
+ORD00488,2025-03-11,CUST0039,Perfume,Beauty,4,50,Debit Card,Bengaluru,200
+ORD00489,2025-07-23,CUST0041,Bed Sheet Set,Home,1,30,Debit Card,Jaipur,30
+ORD00490,2025-06-16,CUST0049,Skincare Kit,Beauty,2,28,Debit Card,Hyderabad,56
+ORD00491,2025-10-16,CUST0026,Sneakers,Fashion,1,55,Net Banking,Mumbai,55
+ORD00492,2025-01-14,CUST0094,Perfume,Beauty,2,50,Cash on Delivery,Bengaluru,100
+ORD00493,2025-12-21,CUST0009,Bed Sheet Set,Home,2,30,Cash on Delivery,Jaipur,60
+ORD00494,2025-05-04,CUST0033,Smart Watch,Electronics,2,80,Credit Card,Hyderabad,160
+ORD00495,2025-11-03,CUST0062,Coffee Maker,Home,1,60,Net Banking,Hyderabad,60
+ORD00496,2025-12-21,CUST0054,Desk Lamp,Home,1,22,Net Banking,Patna,22
+ORD00497,2025-10-02,CUST0077,Sneakers,Fashion,2,55,UPI,Delhi,110
+ORD00498,2025-07-01,CUST0022,Casual T-Shirt,Fashion,2,18,Net Banking,Patna,36
+ORD00499,2025-12-13,CUST0083,Skincare Kit,Beauty,4,28,Cash on Delivery,Pune,112
+ORD00500,2025-02-20,CUST0034,Coffee Maker,Home,1,60,Credit Card,Bengaluru,60
+ORD00501,2025-08-26,CUST0099,Bed Sheet Set,Home,1,30,Net Banking,Mumbai,30
+ORD00502,2025-09-05,CUST0014,Sneakers,Fashion,4,55,Debit Card,Hyderabad,220
+ORD00503,2025-03-14,CUST0045,Bluetooth Speaker,Electronics,1,35,Debit Card,Pune,35
+ORD00504,2025-09-24,CUST0062,Bed Sheet Set,Home,2,30,Debit Card,Jaipur,60
+ORD00505,2025-12-23,CUST0058,Bluetooth Speaker,Electronics,1,35,Debit Card,Delhi,35
+ORD00506,2025-12-30,CUST0015,Jeans,Fashion,1,40,UPI,Pune,40
+ORD00507,2025-03-26,CUST0120,Perfume,Beauty,1,50,Credit Card,Mumbai,50
+ORD00508,2025-10-14,CUST0055,Desk Lamp,Home,1,22,Cash on Delivery,Bengaluru,22
+ORD00509,2025-04-06,CUST0082,Coffee Maker,Home,2,60,Cash on Delivery,Hyderabad,120
+ORD00510,2025-04-12,CUST0058,Wireless Headphones,Electronics,2,45,Net Banking,Hyderabad,90
+ORD00511,2025-04-20,CUST0027,Coffee Maker,Home,1,60,Debit Card,Delhi,60
+ORD00512,2025-10-02,CUST0024,Skincare Kit,Beauty,1,28,Debit Card,Pune,28
+ORD00513,2025-05-15,CUST0086,Casual T-Shirt,Fashion,1,18,Cash on Delivery,Pune,18
+ORD00514,2025-07-20,CUST0076,Skincare Kit,Beauty,1,28,UPI,Pune,28
+ORD00515,2025-11-13,CUST0023,Sneakers,Fashion,3,55,Debit Card,Delhi,165
+ORD00516,2025-03-02,CUST0031,Perfume,Beauty,1,50,Debit Card,Delhi,50
+ORD00517,2025-03-14,CUST0066,Smart Watch,Electronics,1,80,Cash on Delivery,Hyderabad,80
+ORD00518,2025-07-16,CUST0055,Skincare Kit,Beauty,1,28,Credit Card,Jaipur,28
+ORD00519,2025-11-27,CUST0120,Perfume,Beauty,1,50,Credit Card,Mumbai,50
+ORD00520,2025-04-06,CUST0041,Bed Sheet Set,Home,1,30,Cash on Delivery,Patna,30
+ORD00521,2025-09-06,CUST0018,Sneakers,Fashion,4,55,Credit Card,Hyderabad,220
+ORD00522,2025-09-11,CUST0053,Desk Lamp,Home,1,22,Cash on Delivery,Hyderabad,22
+ORD00523,2025-09-08,CUST0022,Yoga Mat,Sports,3,25,UPI,Patna,75
+ORD00524,2025-05-21,CUST0029,Casual T-Shirt,Fashion,1,18,Net Banking,Kolkata,18
+ORD00525,2025-10-17,CUST0096,Smart Watch,Electronics,2,80,Cash on Delivery,Delhi,160
+ORD00526,2025-10-06,CUST0106,Skincare Kit,Beauty,1,28,Debit Card,Patna,28
+ORD00527,2025-04-22,CUST0055,Yoga Mat,Sports,1,25,UPI,Bengaluru,25
+ORD00528,2025-01-17,CUST0058,Jeans,Fashion,3,40,Debit Card,Pune,120
+ORD00529,2025-03-02,CUST0100,Bluetooth Speaker,Electronics,1,35,Credit Card,Bengaluru,35
+ORD00530,2025-06-29,CUST0111,Yoga Mat,Sports,2,25,Net Banking,Hyderabad,50
+ORD00531,2025-04-16,CUST0105,Smart Watch,Electronics,2,80,Credit Card,Patna,160
+ORD00532,2025-05-24,CUST0077,Skincare Kit,Beauty,1,28,Net Banking,Mumbai,28
+ORD00533,2025-05-30,CUST0038,Sneakers,Fashion,4,55,Net Banking,Kolkata,220
+ORD00534,2025-12-14,CUST0105,Desk Lamp,Home,4,22,UPI,Mumbai,88
+ORD00535,2025-05-22,CUST0111,Coffee Maker,Home,3,60,Credit Card,Mumbai,180
+ORD00536,2025-06-14,CUST0107,Casual T-Shirt,Fashion,1,18,Credit Card,Hyderabad,18
+ORD00537,2025-11-20,CUST0035,Bed Sheet Set,Home,1,30,Cash on Delivery,Hyderabad,30
+ORD00538,2025-02-17,CUST0052,Bed Sheet Set,Home,1,30,Net Banking,Kolkata,30
+ORD00539,2025-07-08,CUST0059,Yoga Mat,Sports,3,25,Cash on Delivery,Pune,75
+ORD00540,2025-02-17,CUST0094,Skincare Kit,Beauty,1,28,Cash on Delivery,Pune,28
+ORD00541,2025-07-23,CUST0028,Bluetooth Speaker,Electronics,2,35,Cash on Delivery,Bengaluru,70
+ORD00542,2025-05-26,CUST0044,Bed Sheet Set,Home,1,30,Net Banking,Mumbai,30
+ORD00543,2025-06-25,CUST0115,Skincare Kit,Beauty,3,28,UPI,Patna,84
+ORD00544,2025-08-24,CUST0003,Bluetooth Speaker,Electronics,2,35,UPI,Mumbai,70
+ORD00545,2025-08-08,CUST0026,Bed Sheet Set,Home,1,30,Credit Card,Kolkata,30
+ORD00546,2025-05-21,CUST0012,Smart Watch,Electronics,3,80,Debit Card,Kolkata,240
+ORD00547,2025-11-29,CUST0022,Bluetooth Speaker,Electronics,1,35,UPI,Hyderabad,35
+ORD00548,2025-12-25,CUST0097,Perfume,Beauty,1,50,Credit Card,Hyderabad,50
+ORD00549,2025-02-18,CUST0001,Perfume,Beauty,1,50,Credit Card,Jaipur,50
+ORD00550,2025-04-26,CUST0067,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Patna,35
+ORD00551,2025-03-03,CUST0111,Wireless Headphones,Electronics,2,45,Cash on Delivery,Mumbai,90
+ORD00552,2025-07-16,CUST0012,Bed Sheet Set,Home,1,30,UPI,Delhi,30
+ORD00553,2025-06-03,CUST0018,Sneakers,Fashion,1,55,Cash on Delivery,Mumbai,55
+ORD00554,2025-03-15,CUST0009,Perfume,Beauty,4,50,Net Banking,Patna,200
+ORD00555,2025-08-14,CUST0045,Skincare Kit,Beauty,2,28,Credit Card,Mumbai,56
+ORD00556,2025-08-15,CUST0111,Coffee Maker,Home,2,60,Credit Card,Delhi,120
+ORD00557,2025-03-05,CUST0076,Bluetooth Speaker,Electronics,1,35,Cash on Delivery,Pune,35
+ORD00558,2025-03-13,CUST0032,Coffee Maker,Home,1,60,Debit Card,Delhi,60
+ORD00559,2025-11-04,CUST0093,Casual T-Shirt,Fashion,2,18,Net Banking,Kolkata,36
+ORD00560,2025-12-04,CUST0113,Yoga Mat,Sports,1,25,Debit Card,Bengaluru,25
+ORD00561,2025-04-07,CUST0096,Desk Lamp,Home,2,22,Cash on Delivery,Kolkata,44
+ORD00562,2025-05-03,CUST0064,Perfume,Beauty,1,50,Cash on Delivery,Delhi,50
+ORD00563,2025-11-01,CUST0010,Casual T-Shirt,Fashion,1,18,Net Banking,Patna,18
+ORD00564,2025-03-09,CUST0050,Sneakers,Fashion,3,55,Net Banking,Hyderabad,165
+ORD00565,2025-03-30,CUST0098,Sneakers,Fashion,1,55,Cash on Delivery,Delhi,55
+ORD00566,2025-01-08,CUST0034,Wireless Headphones,Electronics,2,45,Credit Card,Patna,90
+ORD00567,2025-07-23,CUST0065,Wireless Headphones,Electronics,3,45,Debit Card,Hyderabad,135
+ORD00568,2025-02-12,CUST0082,Coffee Maker,Home,2,60,Net Banking,Mumbai,120
+ORD00569,2025-02-10,CUST0066,Jeans,Fashion,1,40,Credit Card,Mumbai,40
+ORD00570,2025-10-28,CUST0082,Desk Lamp,Home,1,22,UPI,Kolkata,22
+ORD00571,2025-05-03,CUST0008,Yoga Mat,Sports,1,25,Credit Card,Delhi,25
+ORD00572,2025-11-10,CUST0078,Coffee Maker,Home,1,60,UPI,Kolkata,60
+ORD00573,2025-03-31,CUST0016,Perfume,Beauty,2,50,UPI,Mumbai,100
+ORD00574,2025-09-12,CUST0045,Yoga Mat,Sports,1,25,Net Banking,Kolkata,25
+ORD00575,2025-05-18,CUST0094,Smart Watch,Electronics,1,80,UPI,Patna,80
+ORD00576,2025-05-20,CUST0068,Sneakers,Fashion,2,55,UPI,Kolkata,110
+ORD00577,2025-11-18,CUST0010,Yoga Mat,Sports,4,25,Cash on Delivery,Jaipur,100
+ORD00578,2025-09-13,CUST0110,Desk Lamp,Home,1,22,Net Banking,Mumbai,22
+ORD00579,2025-02-22,CUST0115,Sneakers,Fashion,1,55,Net Banking,Delhi,55
+ORD00580,2025-01-02,CUST0006,Casual T-Shirt,Fashion,2,18,UPI,Bengaluru,36
+ORD00581,2025-07-16,CUST0118,Wireless Headphones,Electronics,1,45,Credit Card,Mumbai,45
+ORD00582,2025-12-02,CUST0054,Wireless Headphones,Electronics,2,45,Credit Card,Pune,90
+ORD00583,2025-06-13,CUST0035,Casual T-Shirt,Fashion,1,18,UPI,Pune,18
+ORD00584,2025-01-27,CUST0023,Bluetooth Speaker,Electronics,1,35,Credit Card,Patna,35
+ORD00585,2025-08-27,CUST0111,Coffee Maker,Home,1,60,Debit Card,Kolkata,60
+ORD00586,2025-08-22,CUST0002,Sneakers,Fashion,1,55,Debit Card,Bengaluru,55
+ORD00587,2025-06-05,CUST0095,Jeans,Fashion,2,40,Net Banking,Bengaluru,80
+ORD00588,2025-09-10,CUST0099,Bed Sheet Set,Home,1,30,Credit Card,Bengaluru,30
+ORD00589,2025-07-29,CUST0004,Smart Watch,Electronics,1,80,Credit Card,Pune,80
+ORD00590,2025-01-05,CUST0043,Perfume,Beauty,3,50,UPI,Hyderabad,150
+ORD00591,2025-02-23,CUST0027,Yoga Mat,Sports,2,25,Net Banking,Bengaluru,50
+ORD00592,2025-01-31,CUST0019,Coffee Maker,Home,1,60,Debit Card,Delhi,60
+ORD00593,2025-09-24,CUST0053,Wireless Headphones,Electronics,3,45,Debit Card,Jaipur,135
+ORD00594,2025-02-18,CUST0065,Yoga Mat,Sports,1,25,Credit Card,Hyderabad,25
+ORD00595,2025-02-01,CUST0056,Bluetooth Speaker,Electronics,2,35,Credit Card,Bengaluru,70
+ORD00596,2025-06-11,CUST0119,Jeans,Fashion,1,40,Cash on Delivery,Pune,40
+ORD00597,2025-04-30,CUST0010,Sneakers,Fashion,1,55,Credit Card,Mumbai,55
+ORD00598,2025-02-24,CUST0022,Skincare Kit,Beauty,1,28,Cash on Delivery,Jaipur,28
+ORD00599,2025-10-02,CUST0046,Sneakers,Fashion,1,55,Credit Card,Jaipur,55
+ORD00600,2025-03-03,CUST0012,Jeans,Fashion,1,40,Credit Card,Kolkata,40
